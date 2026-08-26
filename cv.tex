@@ -19,8 +19,8 @@
     Enfoque en Análisis de Datos, Backend y Ciencia de Datos Aplicada\\
     Inglés B2 \\
     \vspace{4pt}
-    \href{www.linkedin.com/in/juan-diego-reyes-rod}{LinkedIn} \,|\,
-    \href{https://github.com/Spdrd}{GitHub: Spdrd} \,|\,
+    \href{www.linkedin.com/in/juan-diego-reyes-rod}{LinkedIn}  \textperiodcentered\ 
+    \href{https://github.com/Spdrd}{GitHub: Spdrd}  \textperiodcentered\ 
     \href{https://github.com/PockSite}{GitHub: PockSite}
 \end{center}
 
@@ -33,30 +33,20 @@ Capacidad demostrada para resolver problemas complejos, analizar grandes volúme
 
 %-------------------------------------------
 \section*{Experiencia Profesional}
-
-\textbf{Monitor Académico de Programación}\\
-Pontificia Universidad Javeriana \hfill Ago. 2023 -- Nov. 2024 \\
-Bogotá D.C. | Modalidad híbrida
-
-\begin{itemize}
-    \item Asesoría en cursos de programación avanzada e introducción a la ciencia de datos.
-    \item Explicación de conceptos como análisis de algoritmos, estructuras de datos y memoria dinámica.
-    \item Acompañamiento en temas de programación orientada a objetos, manejo de excepciones y optimización.
-    \item Apoyo en resolución de ejercicios complejos en Java y C++.
-\end{itemize}
-
 \textbf{Programador Freelance}\\
 Independiente \hfill Ago. 2025 -- Feb. 2026 \\
-Bogotá D.C. | Modalidad híbrida
+Bogotá D.C., Modalidad híbrida
 
 \begin{itemize}
     \item Desarrollo de aplicaciones para la gestión, visualización y manipulación de datos utilizando Tkinter y PostgreSQL.
     \item Implementación de herramientas para el procesamiento, limpieza y distribución automatizada de datos empleando Pandas y protocolos SMTP.
+    \item Diseño de una aplicación de escritorio (arquitectura Repository/Service) para el filtrado y consolidación de datos sociales por municipio a partir de bases en Excel, con generación automática de reportes e indicadores mediante Pandas.
+    \item Empaquetado de la aplicación como ejecutable independiente (PyInstaller) para uso por personal no técnico.
 \end{itemize}
 
 \textbf{Colaborador -- Capítulo Javeriano IEEE/ACM}\\
 ACM Javeriana \hfill Sep. 2025 -- Feb. 2026 \\
-Bogotá D.C. | Modalidad híbrida
+Bogotá D.C., Modalidad híbrida
 
 \begin{itemize}
     \item Desarrollo Backend en ElysiaJS.
@@ -64,19 +54,20 @@ Bogotá D.C. | Modalidad híbrida
 
 \textbf{Cofundador -- PockSite}\\
 PockSite \hfill Ene. 2026 -- Actualidad \\
-Bogotá D.C. | Modalidad remota
+Bogotá D.C., Modalidad remota
 
 \begin{itemize}
-    \item Cofundador de PockSite, encargado del desarrollo backend y de la infraestructura DevOps de la plataforma.
-    \item Desarrollo de aplicaciones web fullstack utilizando Angular y FastAPI.
-    \item Integración de frontend con backend mediante consumo de APIs, manejo de estado y procesamiento de datos en tiempo real.
-    \item Despliegue, configuración y administración de infraestructura en entornos productivos (Vercel y Render).
+    \item Cofundador de PockSite, responsable del desarrollo backend y de la infraestructura DevOps de la plataforma.
+    \item Integración de servicios externos en el backend: pasarela de pagos Wompi, plataforma inmobiliaria Domus y APIs de Google (Maps, Authentication y Drive), garantizando comunicación estable con cada proveedor.
+    \item Construcción y mantenimiento de APIs REST consumidas por el frontend en Angular, con manejo de estado y procesamiento de datos en tiempo real.
+    \item Despliegue y administración de aplicaciones en múltiples entornos (Vercel, Render y VPS Hostinger), incluyendo gestión de dominios y configuración de DNS para staging y producción.
+    \item Administración del repositorio en GitHub: estrategia de ramas, revisión de pull requests y control de accesos del equipo.
     \item Lanzamiento de sitios web para clientes: \href{https://www.marckplussinmobiliaria.com}{marckplussinmobiliaria.com} y \href{https://www.bienestarconnataliaguecha.com}{bienestarconnataliaguecha.com}.
 \end{itemize}
 
 \textbf{Proyecto de Grado -- Clasificador de Derechos de Petición}\\
 Pontificia Universidad Javeriana -- UGPP \hfill Feb. 2026 -- Jun. 2026 \\
-Bogotá D.C. | Modalidad híbrida
+Bogotá D.C., Modalidad híbrida
 
 \begin{itemize}
     \item Diseño e implementación de una plataforma para la trazabilidad, clasificación y gestión de requerimientos institucionales mediante técnicas de procesamiento de datos y aprendizaje automático.
@@ -85,7 +76,7 @@ Bogotá D.C. | Modalidad híbrida
 \end{itemize}
 
 %-------------------------------------------
-\section*{Proyectos Personales -- Hobbie IoT}
+\section*{Proyectos Personales -- Hobbies ESP32}
 
 \textbf{\href{https://github.com/Spdrd/esp32-s3-cam-car}{ESP32-S3 Cam Car}}\\
 Vehículo 4WD controlado remotamente con transmisión de video en tiempo real, construido como proyecto de hobbie.
@@ -107,6 +98,18 @@ Dispositivo portátil multifuncional con pantalla circular GC9A01A y sistema de 
     \item Arquitectura modular limpia: lógica de cada funcionalidad encapsulada en clases \texttt{*Manager} e independizada del renderizado en \texttt{ScreenManager}.
     \item Manejo de botones con debounce por callbacks y soporte para visualización de imágenes JPEG via TJpg\_Decoder.
     \item Hardware: ESP32, display circular GC9A01A (SPI), 8 botones físicos. Desarrollado con PlatformIO en C/C++.
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{\href{https://github.com/Spdrd/esp32-remote-led-strip}{ESP32 Remote LED Strip}}\\
+Controlador remoto para tira LED WS2812B mediante comunicación inalámbrica ESP-NOW.
+
+\begin{itemize}
+    \item Receptor ESP32-C3 que decodifica un protocolo binario propio (paquete de 6 bytes: efecto, brillo, RGB y velocidad) para controlar la tira en tiempo real.
+    \item 6 efectos de iluminación (sólido, arcoíris, confeti, sinelon, juggle, fuego) implementados con la librería FastLED.
+    \item Arquitectura modular por componentes (\texttt{LedStripManager}, \texttt{ButtonManager}, \texttt{EspNowManager}, \texttt{GlobalConfig}) y documentación técnica del protocolo para interoperar con un emisor externo.
+    \item Hardware: ESP32-C3 (USB nativo), tira WS2812B (34 LEDs). Desarrollado con PlatformIO en C/C++.
 \end{itemize}
 
 %-------------------------------------------
@@ -137,7 +140,7 @@ Pontificia Universidad Javeriana \hfill Grado Pendiente
 \begin{itemize}
     \item Resolución de problemas
     \item Pensamiento analítico
-    \item Docencia y mentoría
+    \item Aprendizaje autónomo y rápida adaptación tecnológica
 \end{itemize}
 
 \end{document}
